@@ -21,6 +21,9 @@ Contains speech and NLP resources. [INDIC] means related to
 # Supplementary courses
 1. Machine Learning for Signal Processing (Prof. Bhiksha Raj, Carnegie Mellon University)
 
+# Reading group
+1. Conversational AI reading group (https://poonehmousavi.github.io/rg.html)
+
 # Tutorials
 1. x
 
